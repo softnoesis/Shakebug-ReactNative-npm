@@ -68,13 +68,13 @@ you Need to import ShakebugView in root file of application (App.js)
 
 ```javascript
 
-Import ShakebugView from 'shakebug-react-native';
+import ShakebugView from 'shakebug-react-native';
 
 export default App = () => {
     return(
         <ShakebugView 
-            Android_appkey= “your android app key”  
-            iOS_appkey= “your ios app key”
+            Android_appkey= "your android app key"  
+            iOS_appkey= "your ios app key"
             other options...
         >
             //Your code...
@@ -87,13 +87,13 @@ If you use NavigationContainer in App.js/root file (where you import ShakebugVie
 
 ```javascript
 
-Import ShakebugView from 'shakebug-react-native';
+import ShakebugView from 'shakebug-react-native';
 
 export default App = () => {
     return(
         <ShakebugView 
-            Android_appkey= “your android app key”  
-            iOS_appkey= “your ios app key”
+            Android_appkey= "your android app key"  
+            iOS_appkey= "your ios app key"
             other options…
         >
 	        <NavigationContainer independent>
@@ -109,7 +109,7 @@ You can add event on click:
 ```javascript
 
 import { Button } from 'react-native';
-import ShakebugView, { addEventKey } from 'react-native-shakebug';
+import ShakebugView, { addEventKey } from 'shakebug-react-native';
 
 export default App = () => {
     return(
